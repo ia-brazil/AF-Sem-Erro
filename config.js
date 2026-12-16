@@ -8,7 +8,7 @@ window.PAGINA = {
   checkout: "https://pay.cakto.com.br/36etpfh_1474217",
 
   // 2. ID do pixel da Meta (só os números). Deixe "" se ainda não tiver.
-  pixel: "",
+  pixel: "1520597913283427",
 
   // 3. Seus dados. Aparecem no rodapé, na política de privacidade e nos termos.
   responsavel: "IA Brazil",
