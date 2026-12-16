@@ -12,7 +12,7 @@ window.PAGINA = {
 
   // 3. Seus dados. Aparecem no rodapé, na política de privacidade e nos termos.
   responsavel: "IA Brazil",
-  documento: "CPF OU CNPJ",
+  documento: "CNPJ 70.364.499/0001-00",
   email: "contato@iabrazil.com",
 
   // 4. Preço e garantia: precisam ser IGUAIS aos do checkout e dos anúncios.
